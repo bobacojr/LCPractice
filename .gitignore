@@ -1,0 +1,46 @@
+# Language-independent ignores. The language is chosen per assignment, so this
+# covers common build/runtime artifacts without assuming any one toolchain.
+# Edit freely once you have chosen a language.
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs (note: .cursor/ rules ARE tracked on purpose)
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs and temp
+*.log
+*.tmp
+tmp/
+
+# Common build / dependency artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+out/
+target/
+bin/
+obj/
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+.pytest_cache/
+.mypy_cache/
+coverage/
+.coverage
+
+# Local scratch space for experiments you do not want to commit
+scratch/

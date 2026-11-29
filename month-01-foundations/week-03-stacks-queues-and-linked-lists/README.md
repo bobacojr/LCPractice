@@ -15,6 +15,7 @@
 - **Implement:** Implement a stack and queue without built-in collections. Build a text editor core supporting insert, undo and redo.
 - **Acceptance tests (focus):** Undo/redo multiple edits, clear redo after a new edit, and handle empty history; include nested bracket validation.
 - **Recall / explain:** Explain why an array-backed deque usually beats a linked list for a stack; trace a monotonic stack.
+- **Career lab (Revision 3, Weeks 3–4):** Debug an intentionally broken stack, queue or heap using breakpoints and a minimal reproducer ([`labs/debugging/`](../../labs/debugging/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

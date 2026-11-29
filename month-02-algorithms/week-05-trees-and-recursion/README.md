@@ -15,6 +15,7 @@
 - **Implement:** Build an in-memory file system supporting mkdir, create, list, path lookup and recursive size calculation.
 - **Acceptance tests (focus):** Test root, nested directories, name collisions, missing paths and empty trees; define path normalization policy.
 - **Recall / explain:** Draw a tree and trace recursive calls; explain why an unbalanced BST can degrade to O(n).
+- **Career lab (Revision 3):** 45-min paper design of a URL shortener — API, key generation, storage, constraints and one failure ([`designs/`](../../designs/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

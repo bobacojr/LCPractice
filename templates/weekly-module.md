@@ -46,6 +46,9 @@ By the end of this week I can:
 | [`PROGRESS.md`](PROGRESS.md) | Tracking |
 | [`notes.md`](notes.md) | My notes |
 
+## Career lab / Competency check *(when scheduled in Revision 3)*
+- [Link to lab in `designs/`, `labs/sql/`, `labs/debugging/`, or `assessments/` — replaces optional/stretch work, not rest time]
+
 ## Schedule
 [Day-by-day plan with links to the specific tasks.]
 

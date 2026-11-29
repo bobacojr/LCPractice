@@ -13,6 +13,7 @@
 - **Implement:** Two 60-minute simulations: sparse timestamp/code matrix reconstruction; reservation calendar with nonoverlapping intervals.
 - **Acceptance tests (focus):** Implement a small baseline, test it, then add a follow-up (out-of-order records or cancellation); preserve correctness.
 - **Recall / explain:** Review trade-offs, state ownership, error policy and complexity. Repeat a weak exercise without notes.
+- **Career lab (Revision 3, Weeks 21–22):** Include independent debugging of a seeded unfamiliar bug followed by a requirement change ([`labs/debugging/`](../../labs/debugging/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

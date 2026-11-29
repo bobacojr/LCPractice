@@ -91,16 +91,19 @@ Important concepts and problems are reviewed on a schedule. Each week's `PROGRES
 | Recall 1 | ~1 day after learning | Closed-book: re-answer the checkpoint questions you missed or hesitated on |
 | Recall 2 | ~1 week after | Closed-book: explain the concept aloud or in writing; trace an example |
 | Recall 3 | ~1 month after | Closed-book: explain and apply it to a new scenario |
-| Problem reattempt 1 | 2-3 days after first solve (weak items) | Re-solve from memory, timed |
+| Problem reattempt 1 | 1-3 days after first solve (weak items) | Re-solve from memory, timed |
 | Problem reattempt 2 | 1-2 weeks after | Re-solve from memory, timed |
 | Problem reattempt 3 | ~1 month after (items scoring 2 or less) | Re-solve from memory |
 
 Treat these as targets. Move them when life happens; do not skip the later ones.
 
+Every 4th week (Weeks 4, 8, 12, 16, 20, 24), run an independent competency check (`assessments/CHECKPOINTS.md`) combining an unseen algorithm problem with a rotating secondary skill. Score before viewing solutions.
+
 ## 6. Time and carry-forward policy
 
 - Target ~8 hours/week (192 hours over 24 weeks). Use calendar buffer rather than cramming.
 - Record **actual** hours, not planned hours.
+- Scheduled **career labs** (45–90 min; Revision 3) replace optional LeetCode or stretch work, not rest time. If core work is unfinished, defer the lab rather than rushing.
 - If a week is not finished, carry the unfinished assignments into the next week's time. Mark them as *carried* in `PROGRESS.md`. Only carry critical gaps into buffer weeks; mark other postponed work explicitly.
 - If time is short, the roadmap's guidance: do the first two listed problems and the minimum project scope; stretch tasks and optional extensions are skippable.
 

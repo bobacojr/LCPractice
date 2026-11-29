@@ -13,6 +13,7 @@
 - **Implement:** Extend the key-value engine with an append-only log and replay on restart. Optional: periodic snapshots or compaction.
 - **Acceptance tests (focus):** Restart and recover, preserve deletes, handle incomplete trailing records; document durability assumptions.
 - **Recall / explain:** Explain what a write-ahead log guarantees and what it does not; compare hash vs B-tree indexes.
+- **Career lab & checkpoint (Revision 3):** SQL transactions lab — observe a two-session concurrency anomaly and mitigate it ([`labs/sql/`](../../labs/sql/README.md)); Week 16 competency check ([`assessments/`](../../assessments/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

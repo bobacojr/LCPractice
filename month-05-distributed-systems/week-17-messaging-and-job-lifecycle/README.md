@@ -13,6 +13,7 @@
 - **Implement:** Capstone M1: create a small job API and worker using your chosen language, PostgreSQL and a broker (RabbitMQ or Redis Streams).
 - **Acceptance tests (focus):** Submit a job, process it, persist result, expose status; document message schema and state transitions.
 - **Recall / explain:** Explain at-most-once vs at-least-once delivery and why exactly-once effects require additional design.
+- **Career lab (Revision 3):** Capstone design — estimate workload, define job API/schema and lifecycle, and implement validation + minimal owner/tenant access boundary ([`designs/`](../../designs/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

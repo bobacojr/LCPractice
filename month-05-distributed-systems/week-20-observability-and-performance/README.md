@@ -13,6 +13,7 @@
 - **Implement:** Capstone M4: add correlation IDs, metrics, a simple load generator and a short benchmark/failure report.
 - **Acceptance tests (focus):** Run baseline and load tests; simulate unavailable worker/database; record errors, queue growth and recovery.
 - **Recall / explain:** Distinguish latency vs throughput; identify the bottleneck using evidence rather than assumptions.
+- **Career lab & checkpoint (Revision 3):** Observability benchmark report (workload, environment, baseline, failure drills, limitations; [`designs/`](../../designs/README.md)) and Week 20 competency check ([`assessments/`](../../assessments/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

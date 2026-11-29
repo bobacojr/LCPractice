@@ -15,6 +15,7 @@
 - **Implement:** Build a minimum-cost route optimizer on a grid with blocked cells and nonnegative costs, moving only right/down.
 - **Acceptance tests (focus):** Test unreachable targets and one-cell grids; reconstruct a route, not just its cost. Optional: arbitrary moves via Dijkstra.
 - **Recall / explain:** Define the state and recurrence before coding. Compare memoized and bottom-up approaches.
+- **Competency check (Revision 3):** Week 8 checkpoint — unseen coding, explain graph/DP invariants, compare against Week 0 baseline ([`assessments/`](../../assessments/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

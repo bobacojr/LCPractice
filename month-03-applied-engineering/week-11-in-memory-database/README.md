@@ -14,6 +14,7 @@
 - **Implement:** Build a key-value engine with put/get/delete, optional TTL and simple prefix or secondary-index queries.
 - **Acceptance tests (focus):** Test overwrite, missing values, expiry with injected clock, index consistency and deterministic query results.
 - **Recall / explain:** Compare a hash index to a sorted index; identify which queries each supports.
+- **Career lab (Revision 3):** SQL lab — model orders, customers and jobs in PostgreSQL with constraints, joins, aggregates and pagination ([`labs/sql/`](../../labs/sql/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

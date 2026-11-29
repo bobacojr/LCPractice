@@ -15,6 +15,7 @@
 - **Implement:** Implement merge sort and a binary min-heap. Build a priority scheduler with enqueue, peek and run-next operations.
 - **Acceptance tests (focus):** Handle priority ties FIFO, empty queues and repeated priorities; benchmark heap vs repeated sorting.
 - **Recall / explain:** Explain O(n log n) sorting and heap insert/remove; compare stable vs unstable sorts.
+- **Career lab & checkpoint (Revision 3):** Complete the Weeks 3–4 debugging lab ([`labs/debugging/`](../../labs/debugging/README.md)) and Week 4 independent competency check ([`assessments/`](../../assessments/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

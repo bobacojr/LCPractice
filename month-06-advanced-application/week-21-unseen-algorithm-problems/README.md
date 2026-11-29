@@ -14,6 +14,7 @@
 - **Implement:** Complete two blind timed algorithm sessions. Pick problems you have never seen; do not reveal category before attempting.
 - **Acceptance tests (focus):** Record time to plan, implement and test, hint count, correctness and complexity. Reattempt failed problems later.
 - **Recall / explain:** Explain alternatives aloud. If you cannot solve a problem, isolate the missing concept rather than memorizing.
+- **Career lab (Revision 3, Weeks 21–22):** Schedule a human mock interview or peer code review and log verbatim feedback ([`assessments/CHECKPOINTS.md`](../../assessments/CHECKPOINTS.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

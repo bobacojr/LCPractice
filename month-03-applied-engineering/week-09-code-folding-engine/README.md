@@ -14,6 +14,7 @@
 - **Implement:** Build a code-folding module: parse brace blocks; collapse/expand by original offset; render visible source. No UI required.
 - **Acceptance tests (focus):** Nested folding state survives parent expansion; multiple blocks; invalid offsets; unmatched braces. Stretch: ignore comments and strings.
 - **Recall / explain:** Redesign for edits or line numbers; explain which state remains immutable and why.
+- **Career lab (Revision 3):** Independent debugging of a seeded code-folding or diff defect ([`labs/debugging/`](../../labs/debugging/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

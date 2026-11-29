@@ -1,29 +1,30 @@
-# Roadmap: 24 weeks
+# Roadmap: 24 weeks (Revision 3)
 
-Source of truth: [`resources/software_engineering_roadmap_revised.docx`](resources/software_engineering_roadmap_revised.docx) ("Six-month engineering study roadmap"). This file is a navigable Markdown transcription of its sequence, topics and objectives. If the two ever disagree, the document wins; tell your mentor so this file can be corrected.
+Source of truth: [`resources/software_engineering_roadmap_v3.docx`](resources/software_engineering_roadmap_v3.docx) ("Six-month engineering study roadmap — Revision 3", incremental extension of `software_engineering_roadmap_revised.docx`). This file is a navigable Markdown transcription of its sequence, topics, career labs, competency checks and objectives. If the two ever disagree, the Revision 3 document wins; tell your mentor so this file can be corrected.
 
-**Purpose:** develop the ability to take unfamiliar requirements, model the problem, select appropriate data structures and algorithms, implement independently, and explain correctness and trade-offs.
+**Purpose:** develop independent programming, algorithmic problem-solving, backend systems, architecture and debugging; demonstrate correctness and trade-offs under realistic interview conditions.
 
 **Status legend:** **Developed** = full module ready to study. **Outlined** = topics and assignments listed; details will be refined when you approach the week, based on demonstrated gaps.
 
 ## Commitment and guardrails
 
 - Target **8 hours per week** (192 hours over 24 weeks). Use extra calendar time as buffer.
-- Choose **one familiar language for weeks 1-8** (for example Python, Java, TypeScript or C#). Later, choose tools by project needs.
+- Keep **Python for algorithm practice** by default unless you deliberately choose another familiar language (e.g., Java, TypeScript, C#); later choose project tools by need.
 - Use a test framework, Git, a debugger and official documentation.
-- **Baseline** (Week 0): solve an unfamiliar easy problem, attempt a medium, implement a tiny key-value store. Record time, hints and correctness *before* studying. Not pass/fail. See [`week-00-baseline`](month-01-foundations/week-00-baseline/README.md).
-- Early weeks emphasize algorithms (about 40% of time); later weeks emphasize projects (about 60%).
-- If time is limited: do the first two listed problems and the minimum project scope; stretch tasks are optional.
+- **Baseline** (Week 0): solve an unseen Easy problem, attempt an unseen Medium, implement a tiny key-value store. Record time, hints and correctness *before* studying. Not pass/fail. Start from your current week; never redo completed work merely because Revision 3 exists. See [`week-00-baseline`](month-01-foundations/week-00-baseline/README.md).
+- Weeks 1–8 emphasize algorithms; weeks 9–24 emphasize implementation and systems.
+- **Career labs** (45–90 min when scheduled) replace optional LeetCode or stretch work, **not** rest time. If pressed, do two listed problems and the minimum project scope.
+- **Independent competency checks** run every 4th week (Weeks 4, 8, 12, 16, 20, 24) within the existing weekly budget.
 
 ## Weekly cadence (roadmap default)
 
 | Session | Time | Activity |
 |---|---:|---|
-| Mon | 60 min | Read concepts; work a small example on paper |
+| Mon | 60 min | Read concepts; trace an example or complete a short design exercise |
 | Tue | 60 min | LeetCode: attempt first; analyze complexity |
-| Thu | 60 min | LeetCode or structure implementation |
+| Thu | 60 min | LeetCode or structure implementation; include unseen/recall problems |
 | Sat | 180 min | Open-ended exercise / project milestone; add tests |
-| Sun | 120 min | Finish core scope, reattempt an older problem, write review |
+| Sun | 120 min | Finish core scope, career lab or checkpoint; reattempt and review |
 
 Week 1 uses a slightly adapted schedule (study Mon and Tue, LeetCode Thu and Sat). See its README.
 
@@ -123,6 +124,44 @@ Use one repository with separate modules (this one). Each project needs a README
 | 13-16 | HTTP, workers, cache, storage | Local demos of networking, concurrency, eviction and restart recovery |
 | 17-20 | Distributed job-processing capstone | End-to-end jobs, multiple instances/workers, duplicate/crash recovery, measurements |
 | 21-24 | Mock interview portfolio | Timed results, system diagrams, retrospective, targeted next plan |
+
+## Career labs (Revision 3)
+
+Scheduled supplements (45–90 min each), **not** extra hours. Core weekly assignments still come first; drop optional LeetCode or stretch work to make room. If core work is unfinished, defer the lab rather than rushing. Use local test data only.
+
+### Weeks 1–12
+
+| Week | Lab / exercise | Location | Exit evidence |
+|---:|---|---|---|
+| 1–2 | Baseline and retrieval: log an unseen Easy and Medium; reattempt a problem without notes | `month-01-foundations/week-00-baseline/` | Time, hints, correct tests, explanation of invariant |
+| 3–4 | Debug an intentionally broken stack/queue or heap using breakpoints and a minimal reproducer; Week 4 checkpoint | [`labs/debugging/`](labs/debugging/README.md) & [`assessments/`](assessments/README.md) | Failing test before fix; root cause and passing test |
+| 5 | 45-min design: URL shortener (API, key generation, storage, constraints, one failure) | [`designs/`](designs/README.md) | One-page design with alternatives; no implementation required |
+| 7 | 45-min design: dependency scheduler (DAG validation, state, failure behavior) | [`designs/`](designs/README.md) | Diagram, data model, two edge cases |
+| 8 | Checkpoint: unseen coding, explain graph/DP invariants; compare with baseline | [`assessments/`](assessments/README.md) | Record results and next weakest skill |
+| 9 | Independent debugging: seeded code-folding or diff bug (without revealing the fix) | [`labs/debugging/`](labs/debugging/README.md) | Reproduce, locate, explain, fix and test |
+| 11 | SQL lab: model orders, customers and jobs in PostgreSQL; constraints, joins, aggregates and pagination | [`labs/sql/`](labs/sql/README.md) | Schema migration or SQL script; reproducible queries and expected results |
+| 12 | 45-min design: reservation or resource allocator (concurrency, cancellation, constraints); Checkpoint | [`designs/`](designs/README.md) & [`assessments/`](assessments/README.md) | Design note, state invariants and assessment log |
+
+**Early career preparation:** Weeks 1–4: select interview language (Python by default), refresh résumé, write two factual project stories, capture baseline. Weeks 5–8: schedule one peer review or mock; keep a short list of target backend/full-stack roles. Weeks 9–12: begin selective applications and use feedback to prioritize gaps.
+
+### Weeks 13–24
+
+| Week | Lab / exercise | Location | Exit evidence |
+|---:|---|---|---|
+| 13 | Design a small authenticated CRUD API (validation, error contracts, access checks, service boundaries) | [`designs/`](designs/README.md) | API contract and authorization test cases (implement with capstone) |
+| 15 | PostgreSQL performance: seed 100k rows (toward 1M if practical); compare `EXPLAIN (ANALYZE, BUFFERS)` before/after index | [`labs/sql/`](labs/sql/README.md) | Query, plans, elapsed time, rows scanned, index write/storage cost |
+| 16 | Transactions: two sessions to observe a concurrency anomaly; fix with constraint, lock or isolation strategy; Checkpoint | [`labs/sql/`](labs/sql/README.md) & [`assessments/`](assessments/README.md) | Reproducible SQL, before/after behavior and trade-offs |
+| 17 | Capstone design: estimate workload, job API/schema, lifecycle; validation and minimal owner/tenant access boundary | [`designs/`](designs/README.md) | Design note; invalid input and cross-owner access tests |
+| 19 | Reliability design: DB/broker consistency gap, duplicate delivery and crash windows | [`designs/`](designs/README.md) | Failure matrix, idempotency test, documented residual risks |
+| 20 | Observability: correlate request/job IDs, capture latency, throughput, queue depth and errors; repeatable load/failure tests; Checkpoint | [`designs/`](designs/README.md) & [`assessments/`](assessments/README.md) | Benchmark report with workload, environment, baseline and limitations |
+| 21–22 | Human mock interview or peer review; diagnose a seeded unfamiliar bug, then a follow-up requirement change | [`labs/debugging/`](labs/debugging/README.md) & [`assessments/`](assessments/CHECKPOINTS.md) | Reviewer feedback, independent debugging evidence and next action |
+| 23–24 | Two system designs; final blind assessment; revise résumé using actual results; plan next 4 weeks | [`designs/`](designs/README.md) & [`assessments/`](assessments/README.md) | Designs, measured competency record, capstone README |
+
+**Application cadence:** Weeks 13–20: apply selectively as time allows; practice communicating trade-offs and project impact. Weeks 21–24: increase interview practice and applications according to feedback. If interviews arrive earlier, bring timed practice forward without restarting the curriculum.
+
+## Independent competency checks (Revision 3)
+
+Repeat at **Weeks 4, 8, 12, 16, 20 and 24** (60–90 min within existing weekly practice). Pair an unseen algorithm problem (30–45 min) with a rotating secondary skill (30–60 min): **Implementation**, **Debugging**, **SQL**, or **Design**. At Week 24, the final assessment replaces the rotation. Score before viewing solutions; seek external calibration (human reviewer or realistic mock) at least once in months 2–3 and again before Week 24. Track in [`assessments/CHECKPOINTS.md`](assessments/CHECKPOINTS.md).
 
 ## Optional specialization after week 24
 

@@ -14,6 +14,7 @@
 - **Implement:** Build an in-memory allocator: submit/cancel requests, add capacity, fulfill requests by priority and arrival order, and report remaining demand.
 - **Acceptance tests (focus):** Test equal-priority FIFO, partial fulfillment, cancellation, empty queues and conservation of capacity.
 - **Recall / explain:** Why can a heap complicate arbitrary cancellation? Optional variant: simulated exchange order book or sparse-data reconstruction.
+- **Career lab & checkpoint (Revision 3):** 45-min design of a reservation or resource allocator (concurrency, cancellation, constraints; [`designs/`](../../designs/README.md)) and Week 12 competency check ([`assessments/`](../../assessments/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

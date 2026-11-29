@@ -15,6 +15,7 @@
 - **Implement:** Implement binary search from scratch. Build a search/filter CLI over sorted numeric records with range queries and keyword matching.
 - **Acceptance tests (focus):** Test duplicates, absent targets, boundary ranges and empty records; compare linear and indexed searching.
 - **Recall / explain:** Trace binary search by hand; explain when a sliding window fails (e.g. arbitrary negative sums).
+- **Career lab (Revision 3):** Baseline and retrieval — log an unseen Easy and Medium; reattempt a problem without notes (replaces optional/stretch work).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

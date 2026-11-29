@@ -6,11 +6,11 @@
 
 ## Before you begin (one-time, ~20 minutes)
 
-- [ ] Skim [`LEARNING_RULES.md`](../../LEARNING_RULES.md), especially the **hint ladder** and the **AI policy**.
-- [ ] Do the [Week 0 baseline](../week-00-baseline/README.md) (before studying; skip only if you consciously decide to, and note that in `notes.md`).
-- [ ] **Choose your language.** Record it, your test framework and your debugger in [`notes.md`](notes.md). Nothing is installed or scaffolded for you.
-- [ ] Turn off Cursor Tab / inline AI completion for exercise work.
-- [ ] Create a place for your code *beside* each spec (for example `implementations/dynamic-array/src/`). Do this only after choosing a language.
+- [x] Skim [`LEARNING_RULES.md`](../../LEARNING_RULES.md), especially the **hint ladder** and the **AI policy**.
+- [x] Do the [Week 0 baseline](../week-00-baseline/README.md) (before studying; skip only if you consciously decide to, and note that in `notes.md`).
+- [x] **Choose your language.** Record it, your test framework and your debugger in [`notes.md`](notes.md). Nothing is installed or scaffolded for you.
+- [x] Turn off Cursor Tab / inline AI completion for exercise work.
+- [x] Create a place for your code *beside* each spec (for example `implementations/dynamic-array/src/`). Do this only after choosing a language.
 
 ---
 
@@ -47,15 +47,15 @@ Complexity analysis is the vocabulary for every performance decision later in th
 
 ### Estimated study time (~8 hours)
 
-| Day | Duration | Focus | Details |
-|---|---:|---|---|
-| Monday | 60 min | Big O and arrays | [`STUDY.md` Session 1](STUDY.md#session-1-big-o-and-arrays-monday-60-min) |
-| Tuesday | 60 min | Arrays, hashing and collisions | [`STUDY.md` Session 2](STUDY.md#session-2-hashing-and-collisions-tuesday-60-min) |
-| Wednesday | Rest | Optional recall | Re-answer checkpoint questions you were unsure about, from memory (10-15 min) |
-| Thursday | 60 min | LeetCode practice | Problems 217 and 1 |
-| Friday | Rest | Optional review | Review `notes.md`; sketch a hash table's structure from memory |
-| Saturday | 180 min | Remaining LeetCode and implementations | Problems 242 and 49; start the dynamic array |
-| Sunday | 120 min | Remaining implementations, project, weekly review | Finish the dynamic array and hash table; word-frequency project; [`REVIEW.md`](REVIEW.md) |
+| Day       | Duration | Focus                                             | Details                                                                                   |
+| --------- | -------: | ------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Monday    | 60 min   | Big O and arrays                                  | `STUDY.md` [Session 1](STUDY.md#session-1-big-o-and-arrays-monday-60-min)                 |
+| Tuesday   | 60 min   | Arrays, hashing and collisions                    | `STUDY.md` [Session 2](STUDY.md#session-2-hashing-and-collisions-tuesday-60-min)          |
+| Wednesday | Rest     | Optional recall                                   | Re-answer checkpoint questions you were unsure about, from memory (10-15 min)             |
+| Thursday  | 60 min   | LeetCode practice                                 | Problems 217 and 1                                                                        |
+| Friday    | Rest     | Optional review                                   | Review `notes.md`; sketch a hash table's structure from memory                            |
+| Saturday  | 180 min  | Remaining LeetCode and implementations            | Problems 242 and 49; start the dynamic array                                              |
+| Sunday    | 120 min  | Remaining implementations, project, weekly review | Finish the dynamic array and hash table; word-frequency project; [`REVIEW.md`](REVIEW.md) |
 
 > **Honest budget check:** the assigned work totals roughly 9-10 hours if each item takes its suggested time (study ~2.5 h, LeetCode ~2 h, dynamic array ~1.5 h, hash table ~2 h, word frequency ~1 h, review ~0.5 h). **Do not rush to fit.** Record actual time and carry the rest into the next week. See [carry-forward priorities](#carry-forward-priorities).
 

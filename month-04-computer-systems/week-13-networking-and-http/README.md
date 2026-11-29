@@ -13,6 +13,7 @@
 - **Implement:** Build a minimal TCP server that accepts a limited HTTP/1.1 request and returns a response. Support GET only initially.
 - **Acceptance tests (focus):** Test valid requests, malformed input, unknown path, timeout and bounded request size; document unsupported protocol features.
 - **Recall / explain:** Trace a request from client to socket to handler; explain TCP streams vs message boundaries.
+- **Career lab (Revision 3):** Design a small authenticated CRUD API — validation, error contracts, access checks and service boundaries ([`designs/`](../../designs/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

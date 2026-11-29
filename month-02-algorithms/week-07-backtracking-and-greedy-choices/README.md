@@ -15,6 +15,7 @@
 - **Implement:** Build a small Sudoku or constraint solver. Start with a 4x4 board, then optionally support 9x9.
 - **Acceptance tests (focus):** Return a valid solution or unsatisfiable result; reject conflicting givens; test a partially filled board.
 - **Recall / explain:** Explain the difference between backtracking and greedy algorithms; identify when greedy is not justified.
+- **Career lab (Revision 3):** 45-min paper design of a task dependency scheduler — DAG validation, state and failure behavior ([`designs/`](../../designs/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

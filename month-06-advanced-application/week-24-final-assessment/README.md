@@ -12,6 +12,7 @@
 - **Implement:** Complete one unseen Easy, two unseen Mediums, one 60-minute open-ended exercise and one 45-minute system design mock.
 - **Acceptance tests (focus):** Score without AI first; select weakest areas; write a capstone README and a 4-week remediation plan.
 - **Recall / explain:** Compare with week 1 baseline; reimplement an earlier project core from memory; choose next specialization.
+- **Competency check (Revision 3):** Week 24 final blind assessment replaces the checkpoint rotation; compare against baseline and checkpoints, update résumé with actual results, and record final summary in [`assessments/CHECKPOINTS.md`](../../assessments/CHECKPOINTS.md).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 

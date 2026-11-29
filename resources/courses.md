@@ -24,4 +24,7 @@ Language-specific resources are in [`documentation.md`](documentation.md). Choos
 
 ## Added later
 
-Systems, networking, distributed systems and interview-preparation courses will be added here as those weeks are developed, with verified links, so this list stays short enough to use.
+Systems, networking, distributed systems and interview-preparation courses will be added here as those weeks are developed, with verified links, so this list stays short enough to use. Revision 3 supplementary candidates (not yet assigned or re-verified):
+
+- **Operating Systems: Three Easy Pieces (OSTEP)** — `pages.cs.wisc.edu/~remzi/OSTEP/` (processes, memory, concurrency; Phase 4)
+- **MIT 6.824 Distributed Systems** — `pdos.csail.mit.edu/6.824/` (selected lectures; Phase 5)

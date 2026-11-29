@@ -15,12 +15,15 @@ A six-month, independent software engineering curriculum. The repository **is** 
 
 | Path | Purpose |
 |---|---|
-| [`ROADMAP.md`](ROADMAP.md) | The 24-week curriculum overview (source of truth: `resources/software_engineering_roadmap_revised.docx`) |
-| [`PROGRESS.md`](PROGRESS.md) | Central tracker: hours, LeetCode stats, mastery, concepts to review, next actions |
+| [`ROADMAP.md`](ROADMAP.md) | The 24-week curriculum overview (source of truth: `resources/software_engineering_roadmap_v3.docx`, Revision 3) |
+| [`PROGRESS.md`](PROGRESS.md) | Central tracker: hours, LeetCode stats, mastery, career labs, checkpoints, concepts to review, next actions |
 | [`LEARNING_RULES.md`](LEARNING_RULES.md) | Study method, AI policy, hint ladder, mastery rubric, spaced review |
 | [`.cursor/rules/learning-mentor.mdc`](.cursor/rules/learning-mentor.mdc) | Persistent AI rules (applied automatically in every Cursor chat) |
-| [`resources/`](resources/) | Curated books, courses and documentation |
-| [`templates/`](templates/) | Reusable templates for modules, assignments, reflections and reviews |
+| [`resources/`](resources/) | Curated books, courses, documentation, and roadmap workbooks |
+| [`templates/`](templates/) | Reusable templates for modules, assignments, reflections, reviews, designs, labs and checkpoints |
+| [`designs/`](designs/README.md) | One-page system designs and architecture decision records (Revision 3 career labs & Week 23) |
+| [`labs/`](labs/sql/README.md) | Scheduled [`labs/sql/`](labs/sql/README.md) and [`labs/debugging/`](labs/debugging/README.md) exercises (Revision 3) |
+| [`assessments/`](assessments/README.md) | Baseline link, every-4th-week competency checkpoints, and external calibration log (Revision 3) |
 | `month-0N-.../` | Six phases of four weeks each |
 
 Each weekly module follows the same layout:

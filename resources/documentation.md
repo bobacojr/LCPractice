@@ -30,7 +30,7 @@ These are verified now so they are ready when needed. They are **not** assigned 
 |---|---|---|
 | HTTP | [MDN HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP) · [RFC 9110 (semantics)](https://www.rfc-editor.org/rfc/rfc9110) · [RFC 9112 (HTTP/1.1)](https://www.rfc-editor.org/rfc/rfc9112) | Week 13 |
 | Sockets | [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/) | Week 13 |
-| PostgreSQL | [PostgreSQL documentation](https://www.postgresql.org/docs/current/) | Weeks 16-20 |
+| PostgreSQL | [PostgreSQL documentation](https://www.postgresql.org/docs/current/) (`EXPLAIN`, indexes, transaction isolation) | Weeks 11, 15–20 |
 | RabbitMQ | [RabbitMQ documentation](https://www.rabbitmq.com/docs) | Weeks 17-20 (if chosen) |
 | Redis Streams | [Redis Streams](https://redis.io/docs/latest/develop/data-types/streams/) | Weeks 17-20 (if chosen) |
 | Docker Compose | [Compose documentation](https://docs.docker.com/compose/) | Weeks 18-20 |

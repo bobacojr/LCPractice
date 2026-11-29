@@ -125,6 +125,41 @@ Fill at the end of each week. **LC** = solved independently / attempted. **Core*
 | 5 Distributed systems | 17-20 | End-to-end jobs, multiple instances/workers, duplicate/crash recovery, measurements | [ ] |
 | 6 Interview readiness | 21-24 | Timed results, system diagrams, retrospective, targeted next plan | [ ] |
 
+## Competency checkpoints (Revision 3)
+
+Details and external calibration log live in [`assessments/CHECKPOINTS.md`](assessments/CHECKPOINTS.md).
+
+| Week | Algorithm / time / hints | Secondary skill / score (0-4) | Next action |
+|---:|---|---|---|
+| 04 | | | |
+| 08 | | | |
+| 12 | | | |
+| 16 | | | |
+| 20 | | | |
+| 24 | | | |
+
+## Career labs tracker (Revision 3)
+
+Scheduled supplements (45–90 min; replace optional/stretch work, not rest time). Indexes: [`designs/`](designs/README.md), [`labs/sql/`](labs/sql/README.md), [`labs/debugging/`](labs/debugging/README.md).
+
+| Week | Type | Lab | Status | Score (0-4) | Artifact |
+|---:|---|---|---|---:|---|
+| 01–02 | Retrieval | Baseline & unseen reattempt | not started | | |
+| 03–04 | Debugging | Broken stack/queue or heap | not started | | |
+| 05 | Design | URL shortener (45 min) | not started | | |
+| 07 | Design | Dependency scheduler (45 min) | not started | | |
+| 09 | Debugging | Seeded code-folding or diff defect | not started | | |
+| 11 | SQL | Relational schema, constraints, joins, pagination | not started | | |
+| 12 | Design | Reservation / resource allocator (45 min) | not started | | |
+| 13 | Design | Authenticated CRUD API contract & authz tests | not started | | |
+| 15 | SQL | PostgreSQL 100k–1M rows & `EXPLAIN (ANALYZE, BUFFERS)` | not started | | |
+| 16 | SQL | Two-session transaction isolation anomaly & fix | not started | | |
+| 17 | Design | Capstone workload, schema, lifecycle & tenant boundary | not started | | |
+| 19 | Design | Reliability failure matrix & idempotency | not started | | |
+| 20 | Design | Observability & benchmark/failure report | not started | | |
+| 21–22 | Debugging / Mock | Human mock/peer review + seeded bug & req change | not started | | |
+| 23–24 | Design / Final | Two paper designs + final blind assessment | not started | | |
+
 ## Concepts requiring additional review
 
 | Concept | Week learned | Why it needs review | Next review due |

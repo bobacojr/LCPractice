@@ -9,16 +9,17 @@ Hint levels: **0** none, **H1** guiding question, **H2** conceptual, **H3** spec
 
 ## Setup checklist
 
-- [ ] Read `LEARNING_RULES.md`
-- [ ] Week 0 baseline done (or consciously skipped: note in `notes.md`)
-- [ ] Language, test framework and debugger chosen and recorded in `notes.md`
-- [ ] AI autocomplete turned off for exercises
+- [x] Read `LEARNING_RULES.md`
+- [x] Week 0 baseline done (or consciously skipped: note in `notes.md`)
+- [x] Language, test framework and debugger chosen and recorded in `notes.md`
+- [x] AI autocomplete turned off for exercises
 
 ## Task checklist
 
 ### Study
-- [ ] Session 1: Big O and arrays (Princeton 1.4, MIT Lecture 2)
-- [ ] Session 1 paper exercise (growth policies)
+
+- [x] Session 1: Big O and arrays (Princeton 1.4, MIT Lecture 2)
+- [x] Session 1 paper exercise (growth policies)
 - [ ] Checkpoints CP-01 to CP-10 answered in `notes.md`
 - [ ] Session 2: Hashing and collisions (MIT Lecture 4, Princeton 3.4 prose)
 - [ ] Session 2 paper exercise (toy hash table)
@@ -27,12 +28,14 @@ Hint levels: **0** none, **H1** guiding question, **H2** conceptual, **H3** spec
 - [ ] Gated reading done **after** first attempts (ODS 2.1, ODS 5.1, ODS 5.3.3, Princeton listings): write what you learned in `notes.md`
 
 ### LeetCode
+
 - [ ] 217 Contains Duplicate
 - [ ] 1 Two Sum
 - [ ] 242 Valid Anagram
 - [ ] 49 Group Anagrams
 
 ### Implementations
+
 - [ ] Dynamic array: design notes written
 - [ ] Dynamic array: implemented
 - [ ] Dynamic array: own tests cover DA-01 to DA-20
@@ -43,12 +46,14 @@ Hint levels: **0** none, **H1** guiding question, **H2** conceptual, **H3** spec
 - [ ] Hash table: `NOTES.md` completed
 
 ### Project
+
 - [ ] Word-frequency analyzer: design notes written
 - [ ] Word-frequency analyzer: core behavior implemented
 - [ ] Word-frequency analyzer: own tests cover WF-01 to WF-16
 - [ ] Word-frequency analyzer: `NOTES.md` completed
 
 ### Review
+
 - [ ] Reattempted 217 and 1 from memory
 - [ ] `REVIEW.md` completed closed-book
 - [ ] Gaps and next actions recorded below
@@ -142,9 +147,9 @@ Do these **closed-book**. Targets: ~1 day, ~1 week and ~1 month after you first 
 
 Log any time you explicitly lifted the learning rules (what, why, and when you reimplemented independently).
 
-| Date | Exercise | What was provided | Reimplemented independently? |
-|---|---|---|---|
-| | | | |
+| Date       | Exercise           | What was provided | Reimplemented independently? |
+| ---------- | ------------------ | ----------------- | ---------------------------- |
+| 11/28/2026 | CP-01, part 3 only | reference example | No yet                       |
 
 ## Carried forward
 
@@ -162,4 +167,4 @@ Advance to Week 2? Advance when core tests pass and most core tasks score >= 3. 
 
 **Notes / next action:**
 
-*(Roll these totals up into the central [`PROGRESS.md`](../../PROGRESS.md).)*
+*(Roll these totals up into the central* [`PROGRESS.md`](../../PROGRESS.md)*.)*

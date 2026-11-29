@@ -13,6 +13,7 @@
 - **Implement:** Capstone M3: introduce idempotency keys, retry limits, dead-letter handling and recovery after worker termination.
 - **Acceptance tests (focus):** Demonstrate duplicate delivery and crash after commit before ack; prevent duplicate durable effects; document trade-offs.
 - **Recall / explain:** Explain the failure window between database commit and message acknowledgment; outline outbox as a stretch.
+- **Career lab (Revision 3):** Reliability design — identify DB/broker consistency gap, duplicate delivery and crash windows; record failure matrix and residual risks ([`designs/`](../../designs/README.md)).
 
 Labels: E = Easy, M = Medium, H = Hard. "Revisit" = repeat from memory. "Stretch"/"optional" = skip if core work needs more time.
 
